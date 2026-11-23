@@ -41,7 +41,7 @@ int CmdHelpUsage ()
             << "       artworkflow disposition [<filter>]\n"
             << "       artworkflow get <DOM> [<DOM> ...]\n"
             << "       artworkflow help [<command>]\n"
-            << "       artworkflow kanban [<filter>]\n"
+            << "       artworkflow kanban [<set>] [<filter>]\n"
             << "       artworkflow metrics <filter>\n"
             << "       artworkflow new\n"
             << "       artworkflow price <filter>\n"
