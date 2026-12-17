@@ -9,6 +9,8 @@
 - Implemented series report
 - #25 Allow extension to add to ::card and ::mini_card
 - #16 Implement equivalent to gestalt statistics by series
+- Allow configurable Kanban column sets
+- Added 'Sold' to card output
 
 ------ stable ------------------------------------
 ------ current release ---------------------------

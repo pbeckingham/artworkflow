@@ -491,6 +491,15 @@ std::vector <std::string> Painting::card (int width /* = 40 */) const
     lines.push_back (cline.str ());
   }
 
+  if (is_sold ())
+  {
+    Composite cline;
+    cline.add (std::string (width, ' '), 0, card);
+    std::string line (" Sold       " + _action.substr (1));
+    cline.add (line.substr (0, width), 0, card);
+    lines.push_back (cline.str ());
+  }
+
   if (_series != "")
   {
     Composite cline;
